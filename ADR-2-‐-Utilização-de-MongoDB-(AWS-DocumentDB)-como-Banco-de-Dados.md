@@ -1,5 +1,3 @@
-### ADR 2: Utilização de MongoDB (AWS DocumentDB) como Banco de Dados
-
 - **Data**: 23 de julho de 2024
 - **Status**: Proposto
 - **Decisores**: Equipe de Arquitetura da Health&Med
