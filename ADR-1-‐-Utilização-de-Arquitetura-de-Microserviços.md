@@ -1,5 +1,3 @@
-### ADR 1: Utilização de Arquitetura de Microserviços
-
 - **Data**: 23 de julho de 2024
 - **Status**: Proposto
 - **Decisores**: Equipe de Arquitetura da Health&Med
