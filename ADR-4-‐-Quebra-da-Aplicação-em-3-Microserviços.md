@@ -1,5 +1,3 @@
-### ADR 4: Quebra da Aplicação em 3 Microserviços
-
 - **Data**: 23 de julho de 2024
 - **Status**: Proposto
 - **Decisores**: Equipe de Arquitetura da Health&Med
