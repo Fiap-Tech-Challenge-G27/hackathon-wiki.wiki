@@ -39,12 +39,12 @@ Explore os diagramas para obter uma compreensão abrangente da arquitetura do no
 ---
 
 # C1 - Contexto
-
+![](https://github.com/Fiap-Tech-Challenge-G27/hackathon-wiki/blob/main/Hackathon-C1.drawio.png?raw=true)
 # C2 - Containers
-
+![](https://github.com/Fiap-Tech-Challenge-G27/hackathon-wiki/blob/main/Hackathon-C2.drawio.png?raw=true)
 # C3 - Componentes
-
+![](https://github.com/Fiap-Tech-Challenge-G27/hackathon-wiki/blob/main/Hackathon-C3.drawio.png?raw=true)
 # C4 - Código
-
+![](https://github.com/Fiap-Tech-Challenge-G27/hackathon-wiki/blob/main/Hackathon-C4.drawio.png?raw=true)
 
 
