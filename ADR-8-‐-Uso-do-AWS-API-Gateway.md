@@ -2,16 +2,16 @@
 **Status:** Proposto  
 **Decisores:** Equipe de Arquitetura da Health & Med
 
-## Contexto
+#### Contexto
 Com a necessidade de uma arquitetura robusta e escalável para o sistema Health & Med, que inclui telemedicina e gerenciamento de prontuários eletrônicos, é fundamental utilizar uma solução que gerencie e roteie as requisições de maneira eficiente.
 
-## Problema
+#### Problema
 Como gerenciar e rotear as requisições HTTP/HTTPS entre o cliente web e os serviços backend, garantindo alta disponibilidade, escalabilidade e segurança?
 
-## Decisão
+#### Decisão
 Optamos por utilizar o **AWS API Gateway** como ponto de entrada para todas as requisições de API no sistema Health & Med.
 
-## Justificativa
+#### Justificativa
 
 1. **Gestão de Tráfego**
    - O AWS API Gateway pode gerenciar milhares de requisições simultâneas, garantindo que o sistema possa escalar para atender a demanda de até 20.000 usuários simultâneos.
@@ -31,7 +31,7 @@ Optamos por utilizar o **AWS API Gateway** como ponto de entrada para todas as r
 6. **Desempenho**
    - Proporciona baixa latência na entrega das requisições, melhorando a experiência do usuário final.
 
-## Consequências
+#### Consequências
 
 **Positivas:**
 
@@ -46,7 +46,7 @@ Optamos por utilizar o **AWS API Gateway** como ponto de entrada para todas as r
 - Dependência dos serviços AWS, o que pode dificultar uma eventual migração para outra plataforma cloud.
 - Necessidade de configuração inicial e gerenciamento contínuo.
 
-## Ações Necessárias
+#### Ações Necessárias
 
 1. **Configuração do AWS API Gateway:**
    - Configurar o API Gateway para gerenciar e rotear as requisições do cliente web para o backend.
